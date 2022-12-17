@@ -19,4 +19,6 @@ Look at a series of malware samples, and list anomalies and interesting things f
 
 [Linux malware collection](https://github.com/MalwareSamples/Linux-Malware-Samples)
 
-[Binary Analysis Utilities](./Binary-Analysis-Utilities)
+[Notes on Binary Analysis Utilities](./Binary-Analysis-Utilities)
+
+[ELF/Compiler exploration projects](https://github.com/eliminmax/Binary-Exploration)
