@@ -1,0 +1,22 @@
+# Design Project 2
+
+## Deliverable Statement
+
+Look at a series of malware samples, and list anomalies and interesting things found within, using an ELF debugging tool
+
+
+## Objectives
+
+1. [x] Aquire a collection of Linux malware to look at
+
+2. [x] Look into tools that can be used to get info about the ELF file, and evaluate their potential usefulness and scriptability - JSON-formatted output is a major plus here
+
+3. [x] Create a Python script that gathers information about the malware, and extracts potentially notable information
+
+
+
+## References and other links
+
+[Linux malware collection](https://github.com/MalwareSamples/Linux-Malware-Samples)
+
+[Binary Analysis Utilities](./Binary-Analysis-Utilities)
