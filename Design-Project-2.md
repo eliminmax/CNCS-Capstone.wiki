@@ -22,3 +22,5 @@ Look at a series of malware samples, and list anomalies and interesting things f
 [Notes on Binary Analysis Utilities](./Binary-Analysis-Utilities)
 
 [ELF/Compiler exploration projects](https://github.com/eliminmax/Binary-Exploration)
+
+[Capstone Kanban board](https://github.com/users/eliminmax/projects/1/views/1) (I don't really find Kanban boards all that useful, and there's an entry that's just copied from the objectives section here.)
