@@ -7,7 +7,7 @@ Look at a series of malware samples, and list anomalies and interesting things f
 
 ## Objectives
 
-1. [x] Aquire a collection of Linux malware to look at
+1. [x] Acquire a collection of Linux malware to look at
 
 2. [x] Look into tools that can be used to get info about the ELF file, and evaluate their potential usefulness and scriptability - JSON-formatted output is a major plus here
 
