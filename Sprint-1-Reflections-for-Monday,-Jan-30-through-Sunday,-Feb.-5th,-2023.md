@@ -1,0 +1,10 @@
+This week went great!
+
+For my first sprint, I wanted to complete the Tiny Clear Elf collection - making ELF executables that printed a 10-byte escape sequence to clear the terminal screen and scrollback for 9 different hardware platforms, in a minimalist hex editor, bypassing the use of assemblers, let alone compilers. I am happy to say that less than an hour before I began writing this page, the last of them has been completed, and that all 9 are complete. Not only are they complete, but all nine of them combined are barely above 11% the size of the `clear` command provided by `ncurses-bin` in the Ubuntu repos (for amd64).
+
+This week, the main focus was on the MIPS architecture family, specifically o32 little-endian and n64 little-endian (mipsel and mips64el in apt repositories respectively). I regret saving it for last, because it really made things I'd been confused by seem much clearer - it's really an easy-to-understand architecture, relatively speaking, so it's no wonder it's often used as an introduction to assembly.
+
+That said, it was not smooth sailing - a silly mistake I'd made took longer than I'd like it to have to catch - but not too long. I misread my own notes, and thought that the data to write was at memory address `0x200078`, but it was actually `0x020078`. I'm surprised it didn't segfault - it just didn't work.
+
+The biggest disappointment was that I could not shave down the size of the `armel`/`armhf`, `arm64`, or `ppc64el` executables.
+I thought that I could change the memory address that the file was loaded into, so that the data to print was at a memory address that was a multiple of `0x10000`, so that I could set the memory address in a single instruction. Given that it takes at least 2 to load a value larger than `0xffff` into a single register unless the lower 16 bits are all zeroed out. Unfortunately, it must be loaded into an address that's a multiple of `0x40000`, so to make that work, I'd need to add a lot of padding - gaining about 1 kb instead of losing 4 bytes.
