@@ -1,5 +1,3 @@
-# Deliverable 1
-
 The aim of this sprint was to complete the "Tiny Clear Elf" binaries for the non-x86 architectures officially supported by Debian Bullseye. These binaries are minimal binaries made in a minimal environment, with the goal of getting them down to the bare minimum size needed to do 2 things: write a 10-byte control sequence to the standard output to clear the terminal window and scroll back buffer, and exit with exit code zero.
 
 ## Deliverable Statement
