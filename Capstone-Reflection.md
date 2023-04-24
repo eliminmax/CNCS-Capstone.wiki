@@ -61,7 +61,7 @@ While I did not know what I did not know, I was aware that MIPS was a preferred 
 
 As for EvilTCC, I should have read the *Reflections on Trusting Trust* paper a bit more closely. I knew Thompson had discussed quines before unveiling his compiler hack concept, but managed to overlook the part where he indicated that having a quine capable of including extra code beyond the code it uses was a prerequisite to pulling off the attack, and missed the logical connection between quines and self-perpetuating compiler backdoors.
 
-I quickly realized the need for quine-like functionality while planning out my approach to implementing EvilTCC. While the real challenge was actually implementing it, not realizing that it was needed, while I was rereading the paper while preparing to present EvilTCC, I realized I could have avoided some of the planning and logical structure of it.
+I quickly realized the need for quine-like functionality while planning out my approach to implementing EvilTCC. While the real challenge was actually implementing it, not realizing that it was needed, while I was rereading the paper while preparing to present EvilTCC, I realized I could have avoided some of the effort I'd spent planning the logical structure of it.
 
 In that case, I am actually somewhat glad that I missed it, as I think that the challenge of it was part of the fun.
 
@@ -73,4 +73,4 @@ With that in mind, what would I do differently? Not much. There were things I co
 
 This has gotten rather abstract, hasn't it? I suppose that it would be "right" to end this with a solid conclusion, but as I think I've established, I am not always the type to do things the "right" way. Besides, to bring a reflection like this to a "conclusion" would mean that the project is "over". In some sense, it is. I've achieved my goals for the Tiny Clear Elf and EvilTCC projects, and I am almost done with this chapter of my academic career. But I am not going to stop learning - I will never stop pursuing the thrill of reaching an understanding of the technology I use, and of truly understanding, at an instinctual level, how the technology that drives the modern world works. I will never stop trying to further my knowledge. I will never stop doing things the "wrong" way (so long as I am the only one who will be left to clean up if things blow up in my face.)
 
-Wait, that is a halfway decent conclusion after all, if a little self-indulgent and very self-referential. Wait, I've just ruined it by going a bit to far in the self-indulgent self-reference. Oh well.
+Wait, that is a halfway decent conclusion after all, if a little self-indulgent and very self-referential. Wait, I've just ruined it by taking the self-indulgent self-reference too far. Oh well.
