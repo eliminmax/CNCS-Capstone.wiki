@@ -61,7 +61,7 @@ While I did not know what I did not know, I was aware that MIPS was a preferred 
 
 As for EvilTCC, I should have read the *Reflections on Trusting Trust* paper a bit more closely. I knew Thompson had discussed quines before unveiling his compiler hack concept, but managed to overlook the part where he indicated that having a quine capable of including extra code beyond the code it uses was a prerequisite to pulling off the attack, and missed the logical connection between quines and self-perpetuating compiler backdoors.
 
-I quickly realized the need for quine-like functionality while planning out my approach to implementing EvilTCC. While the real challenge was actually implementing it, not realizing that it was needed, while I was rereading the paper while preparing to present EvilTCC, I realized I could have avoided some of the planning and logical structure of it.
+I quickly realized the need for quine-like functionality while planning out my approach to implementing EvilTCC. While the real challenge was actually implementing it, not realizing that it was needed, while I was rereading the paper while preparing to present EvilTCC, I realized I could have avoided some of the effort I'd spent planning the logical structure of it.
 
 In that case, I am actually somewhat glad that I missed it, as I think that the challenge of it was part of the fun.
 
